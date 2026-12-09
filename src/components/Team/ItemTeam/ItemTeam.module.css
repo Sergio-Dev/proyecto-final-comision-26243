@@ -1,0 +1,32 @@
+.itemMember {
+    overflow: hidden;
+}
+
+.imgWrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+.memberImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.memberName {
+    font-weight: 600;
+}
+
+.memberRole {
+    font-weight: 400;
+}
+
+.memberEmail {
+    font-weight: bolder;
+    color: #2b2f32;
+}
+
+.memberEmail:hover{
+    cursor: pointer;
+}
